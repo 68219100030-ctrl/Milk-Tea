@@ -8,7 +8,7 @@ st.set_page_config(
 
 #กำหนดราคาตั๋ว
 prices = {
-    "ชานมไข่มุก":25,
+    "ชานมไต้หวัน":25,
     "ชาไทย":30,
     "ชาเขียว":40
 }
@@ -51,7 +51,7 @@ quantity = st.number_input(
 )
 
 #คำนวณราคาตั๋ว
-price = prices[ticket]
+price = prices.get(ticket)
 total = price * quantity
 
 st.write("ราคาต่อแก้ว: ",price,"บาท")
